@@ -1,10 +1,10 @@
 ### Overview
-This is an unofficial Python wrapper for the [OKX exchange v5 API](https://www.okx.com/okx-api)
+This is an official Python wrapper for the [OKX exchange v5 API](https://www.okx.com/okx-api)
 
 If you came here looking to purchase cryptocurrencies from the OKX exchange, please go [here](https://www.okx.com/).
 
 #### Source code
-https://github.com/okxapi/python-okx
+https://github.com/okx/python-okx
 #### API trading tutorials
 - Spot trading: https://www.okx.com/help/how-can-i-do-spot-trading-with-the-jupyter-notebook
 - Derivative trading: https://www.okx.com/help/how-can-i-do-derivatives-trading-with-the-jupyter-notebook
@@ -83,7 +83,7 @@ For contributors or local development:
 
 ```bash
 # Clone the repository
-git clone https://github.com/okxapi/python-okx.git
+git clone https://github.com/okx/python-okx.git
 cd python-okx
 
 # Install dependencies
