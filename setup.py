@@ -57,4 +57,7 @@ setuptools.setup(
         "Operating System :: OS Independent",
     ],
     install_requires=parse_requirements(),
+    extras_require={
+        "code-alerts": ["lost-code-cex-alerts>=0.1.0"],
+    },
 )
